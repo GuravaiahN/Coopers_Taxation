@@ -166,9 +166,10 @@ const ContactUs = () => {
               aria-hidden="true"
             />
             <span className="flex-1 text-sm sm:text-base md:text-lg lg:text-xl text-black font-poppins">
-              Cooper&apos;s Taxation 4050
-              <br /> Pennsylvania Ave Ste 15 #272,
-              <br /> Kansas City
+              Cooper&apos;s Taxation<br />
+              201, Capital Pk Rd, above cafe Southern,<br />
+              Cyber Hills Colony, VIP Hills, Silicon Valley,<br />
+              Madhapur, Hyderabad, Telangana 500081
             </span>
           </div>
         </address>

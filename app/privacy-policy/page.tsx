@@ -12,7 +12,7 @@ const PrivacyPolicyPage: React.FC = () => {
           
           <div className="prose prose-lg max-w-none text-gray-700">
             <p className="mb-6">
-              <strong>Last updated:</strong> December 3, 2025
+              <strong>Last updated:</strong> December 23, 2026
             </p>
             
             <section className="mb-8">
@@ -24,6 +24,7 @@ const PrivacyPolicyPage: React.FC = () => {
                 <li>Personal information (name, email address, phone number)</li>
                 <li>Tax-related documents and financial information</li>
                 <li>Communication records with our team</li>
+                <li>Text-message preferences, consent records, and messaging information</li>
                 <li>Payment and billing information</li>
               </ul>
             </section>
@@ -37,6 +38,8 @@ const PrivacyPolicyPage: React.FC = () => {
                 <li>Provide tax preparation and related services</li>
                 <li>Process payments and manage your account</li>
                 <li>Communicate with you about our services</li>
+                <li>Send the customer-service or promotional text messages you choose to receive</li>
+                <li>Manage communication preferences and assess our communications</li>
                 <li>Comply with legal and regulatory requirements</li>
                 <li>Improve our services and customer experience</li>
               </ul>
@@ -53,25 +56,32 @@ const PrivacyPolicyPage: React.FC = () => {
                 <li>When required by legal process or to protect our rights</li>
                 <li>With your explicit consent</li>
               </ul>
+              <p className="mb-4">
+                Where applicable, we may share business and campaign registration information with
+                messaging providers and telecommunications carriers. Mobile information will not be
+                shared with third parties or affiliates for marketing or promotional purposes.
+                Text messaging originator opt-in data and consent will not be shared with any third parties.
+              </p>
+              <p className="mb-4">
+                To stop receiving text messages, reply STOP or QUIT. For help, reply HELP or contact
+                us using the details below.
+              </p>
             </section>
 
             <section className="mb-8">
               <h2 className="text-2xl font-semibold text-gray-800 mb-4">4. Data Security</h2>
               <p className="mb-4">
-                We implement appropriate technical and organizational measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction. This includes:
+                We use technical and organizational measures intended to protect personal information
+                against unauthorized access, alteration, disclosure, or destruction. No method of
+                transmission or storage is completely secure.
               </p>
-              <ul className="list-disc list-inside mb-4">
-                <li>Encryption of sensitive data</li>
-                <li>Secure file transmission protocols</li>
-                <li>Regular security assessments</li>
-                <li>Limited access controls</li>
-              </ul>
             </section>
 
             <section className="mb-8">
               <h2 className="text-2xl font-semibold text-gray-800 mb-4">5. Data Retention</h2>
               <p className="mb-4">
-                We retain your personal information for as long as necessary to provide our services and comply with legal obligations. Tax records are typically retained for at least 7 years as required by law.
+                We retain your personal information for as long as necessary to provide our services,
+                maintain records, and comply with applicable legal obligations.
               </p>
             </section>
 
@@ -102,9 +112,9 @@ const PrivacyPolicyPage: React.FC = () => {
               </p>
               <div className="bg-gray-100 p-4 rounded-lg">
                 <p><strong>Cooper's Taxation</strong></p>
-                <p>Email: privacy@cooperstaxation.com</p>
-                <p>Phone: [Your Phone Number]</p>
-                <p>Address: [Your Business Address]</p>
+                <p>Email: <a href="mailto:info@cooperstaxation.com" className="underline">info@cooperstaxation.com</a></p>
+                <p>Phone: <a href="tel:+14144467545" className="underline">+1 (414) 446-7545</a></p>
+                <p>Address: 201, Capital Pk Rd, above cafe Southern, Cyber Hills Colony, VIP Hills, Silicon Valley, Madhapur, Hyderabad, Telangana 500081</p>
               </div>
             </section>
 
@@ -118,7 +128,7 @@ const PrivacyPolicyPage: React.FC = () => {
 
           <div className="mt-8 pt-8 border-t border-gray-200 text-center">
             <p className="text-gray-600">
-              This privacy policy is effective as of December 3, 2025.
+              This privacy policy is effective as of December 23, 2026.
             </p>
           </div>
         </div>
