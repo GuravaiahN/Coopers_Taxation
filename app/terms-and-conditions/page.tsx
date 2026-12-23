@@ -1,4 +1,5 @@
 import React from 'react';
+import Link from 'next/link';
 
 export const dynamic = 'force-static';
 
@@ -34,8 +35,8 @@ const TermsOfUse = () => {
             accounting, bookkeeping, business advisory, business incorporation,
             and payroll services to a wide variety of clients ranging from
             individuals to small to medium-sized businesses since 2003. We at
-            Cooper&apos;s Taxation are sensitive to customer concerns and ensure
-            absolute confidentiality and privacy of any information given to us.
+            Cooper&apos;s Taxation are sensitive to customer concerns and take
+            the confidentiality and privacy of information given to us seriously.
             Customers can specify their preferred method of contact with us, and
             we will not disclose their identity without their expressed or
             written consent.
@@ -56,7 +57,7 @@ const TermsOfUse = () => {
             Cooper&apos;s Taxation has a legal duty to protect the
             confidentiality of taxpayer information. We take reasonable steps to
             protect any information you submit via our website, in accordance
-            with relevant legislation in India. This includes taking measures to
+            with applicable requirements. This includes taking measures to
             protect your data both online and offline from unauthorized access,
             disclosure, or destruction.
           </p>
@@ -69,7 +70,7 @@ const TermsOfUse = () => {
             protect personal information. However, security cannot be absolutely
             guaranteed. Access to personal information is limited to those with
             a need to know, and we retain such information only as long as
-            necessary or until the individual requests deletion.
+            necessary for our services and applicable legal obligations.
           </p>
 
           <h3 className="text-lg font-semibold font-poppins mt-4">
@@ -81,6 +82,17 @@ const TermsOfUse = () => {
             that is defamatory, obscene, abusive, or in violation of applicable
             laws. Cooper&apos;s Taxation reserves the right to terminate or
             remove such content.
+          </p>
+
+          <h3 className="text-lg font-semibold font-poppins mt-4">Website Use and Liability</h3>
+          <p className="font-poppins text-lg">
+            Do not use the website unlawfully, attempt unauthorized access, interfere
+            with its security or availability, or use its materials in violation of
+            intellectual property rights. Website information is provided for general
+            informational purposes and may not be error-free. To the extent permitted
+            by applicable law, Cooper&apos;s Taxation is not liable for losses arising
+            from use of, or inability to use, the website. Nothing in these terms limits
+            rights or liability that cannot lawfully be limited.
           </p>
 
           <h3 className="text-lg font-semibold  font-poppins mt-4">
@@ -110,6 +122,24 @@ const TermsOfUse = () => {
             Information you provide via this site may be used to improve our
             services or communicate with you. We may also use your information
             for internal marketing and research purposes.
+          </p>
+
+          <h2 className="text-2xl font-semibold text-[#C84B31] mt-8 font-poppins">
+            Text Messaging Terms
+          </h2>
+          <p className="font-poppins text-lg">
+            If you opt in, Cooper&apos;s Taxation may send you customer-service text
+            messages about your inquiries and services, marketing and promotional
+            messages, or both, according to the preferences you select. Message
+            frequency varies. Message and data rates may apply. Consent to text
+            messages is not a condition of purchase.
+          </p>
+          <p className="font-poppins text-lg">
+            To stop receiving text messages, reply STOP or QUIT at any time. For
+            help, reply HELP, call <a className="underline" href="tel:+14144467545">+1 (414) 446-7545</a>,
+            {' '}or email <a className="underline" href="mailto:info@cooperstaxation.com">info@cooperstaxation.com</a>.
+            See our <Link className="underline" href="/privacy-policy">Privacy Policy</Link> for
+            information about how we handle your data.
           </p>
 
           <h3 className="text-lg font-semibold font-poppins mt-4">
@@ -154,9 +184,10 @@ const TermsOfUse = () => {
             Contact Information :
           </h1>
           <p className="font-poppins text-lg">
-            Cooper&apos;s Taxation 4050
-            <br /> Pennsylvania Ave Ste 15 #272,
-            <br /> Kansas City
+            Cooper&apos;s Taxation<br />
+            201, Capital Pk Rd, above cafe Southern,<br />
+            Cyber Hills Colony, VIP Hills, Silicon Valley,<br />
+            Madhapur, Hyderabad, Telangana 500081
           </p>
           <p className="font-poppins text-lg">
             For any further questions, call us at{' '}
